@@ -11,7 +11,7 @@ class Solution {
         }
         return count;
     }
-    private void bfs(int i,boolean[] vis,int[][] adj){
+    public static void bfs(int i,boolean[] vis,int[][] adj){
         int n = adj.length;
         vis[i]=true;
         Queue<Integer> q = new LinkedList<>();
